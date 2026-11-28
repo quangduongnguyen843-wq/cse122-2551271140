@@ -1,0 +1,68 @@
+:root {
+    --goc-gradient: #C9A227;
+    --doi-gradient: #A8861B;
+    --chu-trang: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #F5F5F5;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.banner {
+    max-width: 820px;
+    margin: 24px;
+    padding: 28px 36px;
+    color: var(--chu-trang);
+    background-image: linear-gradient(160deg, var(--goc-gradient), var(--doi-gradient));
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.banner h1 {
+    margin: 0 0 20px;
+    font-size: 26px;
+    text-align: center;
+    color: var(--chu-trang);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.banner p {
+    margin: 0 0 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.banner p:last-child {
+    margin-bottom: 0;
+}
+
+.anh-noi {
+    float: right;
+    width: 260px;
+    margin: 0 0 14px 18px;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+    .banner {
+        margin: 0;
+        padding: 20px;
+    }
+
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 14px 0;
+    }
+}
