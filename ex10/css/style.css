@@ -1,0 +1,129 @@
+:root {
+    --xan-co-vit: #0f766e;
+    --vi-nhat: #e2e8f0;
+    --vi-o: #cbd5e1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+    background-color: var(--xan-co-vit);
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form header h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.the-form header p {
+    font-size: 14px;
+}
+
+.noi-dung-form {
+    padding: 24px 26px 28px;
+}
+
+.dong2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.ot-nhap label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.ot-nhap input,
+.ot-nhap select,
+.ot-nhap textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+    background-color: #FFFFFF;
+    border: 1px solid var(--vi-o);
+    border-radius: 8px;
+}
+
+.ot-nhap textarea {
+    resize: vertical;
+}
+
+.noi-dung-form > .ot-nhap {
+    margin-bottom: 18px;
+}
+
+.dong-dong-y {
+    align-items: flex-start;
+}
+
+.dong-dong-y input[type="checkbox"] {
+    justify-self: end;
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    accent-color: var(--xan-co-vit);
+}
+
+.nhan-dong-y {
+    font-size: 14px;
+    color: #1e293b;
+    text-align: center;
+    margin: 0;
+}
+
+.dong-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nut-gui,
+.nut-lai {
+    font-size: 15px;
+    font-family: inherit;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: var(--xan-co-vit);
+    color: #FFFFFF;
+}
+
+.nut-lai {
+    background-color: var(--vi-nhat);
+    color: #334155;
+}
