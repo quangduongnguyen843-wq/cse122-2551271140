@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #FFFFFF;
+}
+
+.cong-thong-tin {
+    display: grid;
+    grid-template-columns: 200px 1fr 140px;
+    grid-template-rows: 56px 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   qc";
+    min-height: 100vh;
+}
+
+/* Vùng banner */
+.banner {
+    grid-area: banner;
+    background-color: #C62828;
+    background-image: url("../images/banner-bg.png");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+}
+
+.banner .logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.banner h1 {
+    color: #FFFFFF;
+    font-size: 19px;
+}
+
+/* Vùng menu */
+.menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, #C62828, #8E0000);
+}
+
+.menu a {
+    display: block;
+    color: #FFFFFF;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 11px 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Vùng nội dung chính */
+.main {
+    grid-area: main;
+    padding: 18px 26px;
+}
+
+.main h2 {
+    color: #C62828;
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.duong-dan {
+    background-color: #FFD966;
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.duong-dan a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.duong-dan a:hover {
+    text-decoration: underline;
+}
+
+.khoi-bai-tap {
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    margin-top: 18px;
+    padding: 18px 20px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.mau-giua {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Vùng quảng cáo */
+.qc {
+    grid-area: qc;
+    padding: 12px 10px;
+}
+
+.qc img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+/* Di động: gộp về 1 cột */
+@media (max-width: 700px) {
+    .cong-thong-tin {
+        grid-template-columns: 1fr;
+        grid-template-rows: 56px auto auto auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .qc {
+        display: flex;
+        gap: 12px;
+    }
+
+    .qc img {
+        width: 140px;
+        margin-bottom: 0;
+    }
+}
