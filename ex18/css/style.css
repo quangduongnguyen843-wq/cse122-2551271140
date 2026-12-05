@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #333;
+  background-color: #fffaf5;
+  line-height: 1.65;
+}
+
+.bai-viet {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+}
+
+/* Tiêu đề 2 dòng: dòng dưới nhỏ hơn và nét thường */
+h1 {
+  color: #E65100;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #ffccbc;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+/* Bài viết: lưới 2 cột tỉ lệ 2fr : 1fr */
+.cotbai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin: 26px 0;
+}
+
+.cot-bai p {
+  margin-bottom: 14px;
+  text-align: justify;
+}
+
+/* Drop cap chỉ cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.9;
+  float: left;
+  margin: 6px 10px 0 0;
+}
+
+.anh-bai img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.anh-bai figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  font-style: italic;
+  color: #8d6e63;
+  text-align: center;
+}
+
+/* Hộp chuyên đề */
+.huong-vi {
+  border: 2px solid #2E7D32;
+  background-color: #f4fbf4;
+  border-radius: 8px;
+  padding: 18px 22px;
+}
+
+.huong-vi h2 {
+  color: #2E7D32;
+  font-size: 20px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.huong-vi ul {
+  list-style: none;
+  columns: 2;
+  column-gap: 36px;
+}
+
+.huong-vi li {
+  padding: 4px 0;
+  break-inside: avoid;
+}
+
+.huong-vi li::before {
+  content: "• ";
+  color: #2E7D32;
+}
+
+@media (max-width: 640px) {
+  .cotbai {
+    grid-template-columns: 1fr;
+  }
+
+  .huong-vi ul {
+    columns: 1;
+  }
+}
