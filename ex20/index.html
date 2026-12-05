@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <svg width="0" height="0">
+        <filter id="song">
+            <feTurbulence type="fractalNoise" baseFrequency="0.01 0.08" numOctaves="2" seed="3" result="noise"></feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="25"></feDisplacementMap>
+        </filter>
+    </svg>
+
+    <main class="phong-thi-nghiem">
+        <div class="khung-anh">
+            <img id="anh" src="images/hoahong.png" alt="Hoa hồng">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </div>
+
+        <div class="thanh-nut">
+            <button class="nut hien-tai" data-filter="grayscale(1)">Gray</button>
+            <button class="nut" data-filter="grayscale(1) invert(1)">Xray</button>
+            <button class="nut" data-filter="invert(1)">Invert</button>
+            <button class="nut" data-transform="scaleX(-1)">FlipH</button>
+            <button class="nut" data-transform="scaleY(-1)">FlipV</button>
+            <button class="nut" data-filter="drop-shadow(0 0 10px rgba(255,255,255,0.9)) drop-shadow(0 0 25px rgba(255,200,0,0.7))">Glow</button>
+            <button class="nut" data-filter="drop-shadow(5px 5px 6px rgba(0,0,0,0.6))">Shadow</button>
+            <button class="nut" data-filter="drop-shadow(10px 10px 0 rgba(0,0,0,0.75))">Bold Shadow</button>
+            <button class="nut" data-filter="drop-shadow(15px 15px 15px rgba(0,0,0,0.8))">DropShadow</button>
+            <button class="nut" data-filter="blur(4px)">Blur</button>
+            <button class="nut" data-svg="song">Wave</button>
+            <button class="nut" data-filter="grayscale(1) contrast(4) brightness(1.3)">Mask</button>
+            <button class="nut" data-filter="opacity(0.3)">Alpha</button>
+        </div>
+    </main>
+
+    <script>
+        const anh = document.getElementById("anh");
+        const cacNut = document.querySelectorAll(".nut");
+        cacNut.forEach(nut => {
+            nut.addEventListener("click", () => {
+                cacNut.forEach(n => n.classList.remove("hien-tai"));
+                nut.classList.add("hien-tai");
+                anh.style.transform = nut.dataset.transform || "none";
+                if (nut.dataset.svg) {
+                    anh.style.filter = "url(#" + nut.dataset.svg + ")";
+                } else {
+                    anh.style.filter = nut.dataset.filter || "none";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
