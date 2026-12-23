@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Vỏ máy tính */
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background-color: #111827;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình hiển thị */
+.man-hinh {
+    background-color: #022c22;
+    color: #4ade80;
+    font-family: "Courier New", Consolas, monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border: 1px solid #064e3b;
+    overflow: hidden;
+}
+
+.phep-tinh {
+    font-size: 15px;
+    min-height: 22px;
+    line-height: 22px;
+    opacity: 0.85;
+    word-break: break-all;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.25;
+    margin-top: 4px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+/* Bàn phím lưới 4 cột x 5 hàng */
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.15s ease, transform 0.08s ease;
+    user-select: none;
+}
+
+.nut:hover {
+    filter: brightness(1.15);
+}
+
+.nut:active {
+    transform: scale(0.95);
+}
+
+/* Nút số 0-9 và dấu . */
+.nut-so {
+    background-color: #25313f;
+}
+
+/* Nút số 0 chiếm 2 cột */
+.nut-khong {
+    grid-column: span 2;
+}
+
+/* Nút phép tính +, -, ×, ÷, %, ( ) */
+.nut-phep-tinh {
+    background-color: #0d6efd;
+}
+
+/* Nút C xóa màn hình */
+.nut-xoa {
+    background-color: #dc2626;
+}
+
+/* Nút = tính kết quả */
+.nut-bang {
+    background-color: #16a34a;
+}
