@@ -105,3 +105,22 @@ body {
 .nut-bang {
     background-color: #16a34a;
 }
+
+/* Responsive cho màn hình điện thoại nhỏ */
+@media (max-width: 420px) {
+    .may-tinh {
+        padding: 16px;
+    }
+
+    .nut {
+        height: 48px;
+        font-size: 18px;
+    }
+}
+
+/* Hỗ trợ chế độ tối (Dark mode) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #020617;
+    }
+}
