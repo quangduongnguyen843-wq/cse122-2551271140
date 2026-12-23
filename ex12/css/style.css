@@ -127,3 +127,42 @@ body {
 .nut-in:hover {
     background-color: #37474F;
 }
+
+/* Responsive cho màn hình điện thoại nhỏ */
+@media (max-width: 480px) {
+    .khung-bai {
+        padding: 16px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .nut-in {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+/* Hỗ trợ chế độ tối (Dark mode) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+    }
+
+    .khung-bai {
+        background-color: rgba(30, 30, 30, 0.94);
+        color: #f1f1f1;
+    }
+
+    .nhom-nhap label {
+        color: #e0e0e0;
+    }
+
+    .nhom-nhap input {
+        background-color: #2b2b2b;
+        color: #ffffff;
+        border-color: #555555;
+    }
+}
