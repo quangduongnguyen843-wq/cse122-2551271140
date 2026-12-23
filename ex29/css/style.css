@@ -1,0 +1,27 @@
+.container {
+    max-width: 960px;
+}
+
+.table th,
+.table td {
+    white-space: nowrap;
+}
+
+/* Cho phép thanh tiêu đề xuống dòng gọn gàng trên màn hình hẹp */
+@media (max-width: 576px) {
+    .tieu-de-bang {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .card-body.p-7 {
+        padding: 1rem;
+    }
+}
+
+/* Hỗ trợ nhận diện chế độ tối của trình duyệt */
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        color-scheme: light dark;
+    }
+}
