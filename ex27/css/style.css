@@ -1,0 +1,18 @@
+.card-img-top {
+    height: 175px;
+    object-fit: cover;
+}
+
+/* Điều chỉnh chiều cao ảnh trên màn hình điện thoại nhỏ */
+@media (max-width: 575px) {
+    .card-img-top {
+        height: 195px;
+    }
+}
+
+/* Hỗ trợ nhận diện chế độ tối của trình duyệt */
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        color-scheme: light dark;
+    }
+}
