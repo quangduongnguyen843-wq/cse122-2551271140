@@ -1,0 +1,22 @@
+.container {
+    max-width: 900px;
+}
+
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+
+/* Điều chỉnh kích thước ảnh trình chiếu trên màn hình di động */
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 240px;
+    }
+}
+
+/* Hỗ trợ nhận diện chế độ tối của trình duyệt */
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        color-scheme: light dark;
+    }
+}
