@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Khung chính chứa toàn bộ ứng dụng */
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    padding: 24px;
+    text-align: center;
+}
+
+/* Khung tờ lịch bloc */
+.to-lich {
+    background-color: #FFFFFF;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 22px 16px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.to-lich .nam {
+    color: #C62828;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.to-lich .thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.to-lich .ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin: 6px 0;
+}
+
+.to-lich .thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* Dòng lời chào theo buổi */
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 16px 0;
+}
+
+/* Biểu mẫu tra cứu */
+#form-lich {
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 14px 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+}
+
+.nhom-nhap label {
+    font-size: 13px;
+    color: #333;
+}
+
+.nhom-nhap input {
+    width: 100%;
+    padding: 6px 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+    outline: none;
+}
+
+.nhom-nhap input:focus {
+    border-color: #1565C0;
+}
+
+.nut-in {
+    background-color: #4b5d67;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    line-height: 1.2;
+    max-width: 64px;
+    transition: background-color 0.2s ease;
+}
+
+.nut-in:hover {
+    background-color: #37474F;
+}
