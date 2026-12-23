@@ -1,0 +1,17 @@
+.club-card {
+    max-width: 720px;
+}
+
+/* Điều chỉnh đệm nhẹ trên màn hình di động nhỏ */
+@media (max-width: 576px) {
+    .club-card .card-body {
+        padding: 1rem;
+    }
+}
+
+/* Hỗ trợ nhận diện chế độ tối của trình duyệt */
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        color-scheme: light dark;
+    }
+}
