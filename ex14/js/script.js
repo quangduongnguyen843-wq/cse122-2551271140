@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", function () {
             .map(function (kyQuan) {
                 return `
                     <article class="the">
-                        <img src="${kyQuan.hinhAnh}" alt="${kyQuan.ten}">
+                        <img src="${kyQuan.hinhAnh}" alt="${kyQuan.ten}" width="400" height="150">
                         <div class="noi-dung-the">
                             <h2>${kyQuan.soThuTu}. ${kyQuan.ten}</h2>
                             <p>${kyQuan.moTa}</p>
