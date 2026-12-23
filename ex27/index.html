@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion</title>
+    <!-- Nạp Bootstrap 6.0.0-alpha.2 qua CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1 py-7">
+    <main class="container">
+        <h2 class="text-center fg-danger mb-7">Danh lam thắng cảnh</h2>
+
+        <!-- 1. Lưới 3 thẻ địa danh -->
+        <section class="row g-7" aria-label="Danh sách danh lam thắng cảnh">
+            <!-- Địa danh 1: Hang Sơn Đoòng -->
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img
+                        src="images/2-son-doong.jpg"
+                        class="card-img-top"
+                        alt="Hang Sơn Đoòng"
+                        width="400"
+                        height="175"
+                    >
+                    <div class="card-body">
+                        <h5 class="card-title">Hang Sơn Đoòng</h5>
+                        <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+                        <button
+                            type="button"
+                            class="btn-solid theme-danger mt-auto w-100"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Hang Sơn Đoòng"
+                            data-info="Lịch trình: Tour thám hiểm 4 ngày 3 đêm tại Vườn quốc gia Phong Nha - Kẻ Bàng, Quảng Bình. Giá vé tham khảo: 75.000.000đ/người (bao gồm trang thiết bị an toàn, hướng dẫn viên và porter)."
+                        >
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Địa danh 2: Đồng bằng sông Cửu Long -->
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img
+                        src="images/5-mekong.jpg"
+                        class="card-img-top"
+                        alt="Đồng bằng sông Cửu Long"
+                        width="400"
+                        height="175"
+                    >
+                    <div class="card-body">
+                        <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
+                        <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+                        <button
+                            type="button"
+                            class="btn-solid theme-danger mt-auto w-100"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Đồng bằng sông Cửu Long"
+                            data-info="Lịch trình: 2 ngày 1 đêm tham quan chợ nổi Cái Răng, thưởng thức trái cây miệt vườn và nghe đờn ca tài tử. Giá vé tham khảo: 2.500.000đ - 3.500.000đ/người."
+                        >
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Địa danh 3: Động Phong Nha -->
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img
+                        src="images/6-phong-nha.jpg"
+                        class="card-img-top"
+                        alt="Động Phong Nha"
+                        width="400"
+                        height="175"
+                    >
+                    <div class="card-body">
+                        <h5 class="card-title">Động Phong Nha</h5>
+                        <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+                        <button
+                            type="button"
+                            class="btn-solid theme-danger mt-auto w-100"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Động Phong Nha"
+                            data-info="Lịch trình: 1 ngày đi thuyền trên dòng sông Son xanh biếc khám phá hệ thống hang động và thạch nhũ kỳ ảo. Giá vé tham khảo: 1.500.000đ - 2.800.000đ/người."
+                        >
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. Khối Câu hỏi thường gặp (Accordion dựa trên <details>) -->
+        <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
+            <details class="accordion-item" name="ac" open>
+                <summary class="accordion-header">
+                    Kinh nghiệm du lịch
+                    <svg class="accordion-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+                </div>
+            </details>
+
+            <details class="accordion-item" name="ac">
+                <summary class="accordion-header">
+                    Chi phí dự kiến
+                    <svg class="accordion-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+                </div>
+            </details>
+        </div>
+    </main>
+
+    <!-- 3. Hộp thoại chi tiết (Dialog của Bootstrap 6) -->
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+        <div class="dialog-header">
+            <h5 class="dialog-title" id="mdTitle">Chi tiết địa danh</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng"></button>
+        </div>
+        <div class="dialog-body" id="mdBody"></div>
+        <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+        </div>
+    </dialog>
+
+    <!-- Nạp Bootstrap 6 JS dạng module -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+        const dialogEl = document.getElementById("md");
+        const titleEl = document.getElementById("mdTitle");
+        const bodyEl = document.getElementById("mdBody");
+
+        dialogEl.addEventListener("show.bs.dialog", function (event) {
+            const button = event.relatedTarget;
+            if (!button) return;
+
+            titleEl.textContent = button.getAttribute("data-title") || "Chi tiết";
+            bodyEl.textContent = button.getAttribute("data-info") || "";
+        });
+    </script>
+</body>
+</html>
