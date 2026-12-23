@@ -101,3 +101,30 @@ header h1 {
         grid-template-columns: 1fr;
     }
 }
+
+/* Hỗ trợ chế độ tối (Dark mode) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121814;
+        color: #e2e8e4;
+    }
+
+    .khung-trang,
+    .the {
+        background-color: #1c241e;
+        border-color: #2e3d32;
+    }
+
+    .dan-nhap {
+        color: #81c784;
+        border-bottom-color: #2e3d32;
+    }
+
+    .noi-dung-the h2 {
+        color: #81c784;
+    }
+
+    .noi-dung-the p {
+        color: #cfd8d3;
+    }
+}
