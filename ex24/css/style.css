@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f6;
+    color: #0f172a;
+    min-height: 100vh;
+    padding: 32px 20px;
+}
+
+.pricing-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px 28px 36px;
+}
+
+/* Tiêu đề bảng giá */
+.pricing-header {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.pricing-header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.pricing-header p {
+    font-size: 13.5px;
+    color: #64748b;
+}
+
+/* Lưới 3 cột */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Mỗi thẻ gói dịch vụ (Flexbox dọc để nút thẳng hàng ở đáy) */
+.plan {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+}
+
+/* Gói nổi bật ở giữa (.plan.hot) */
+.plan.hot {
+    border: 2px solid #4f46e5;
+    transform: translateY(-10px);
+    box-shadow: 0 14px 32px rgba(79, 70, 229, 0.22);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+/* Nhãn phân loại */
+.badge {
+    display: inline-block;
+    background-color: #f1f5f9;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background-color: #eef2ff;
+    color: #4f46e5;
+}
+
+.plan-name {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Giá tiền */
+.plan-price {
+    margin-bottom: 18px;
+}
+
+.plan-price .amount {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.plan-price .unit {
+    font-size: 13px;
+    color: #64748b;
+    margin-left: 2px;
+}
+
+/* Danh sách quyền lợi chiếm phần trống còn lại */
+.features {
+    list-style: none;
+    width: 100%;
+    flex: 1;
+    margin-bottom: 22px;
+}
+
+.features li {
+    font-size: 13.5px;
+    color: #475569;
+    padding: 7px 0;
+}
+
+/* Nút bấm thẳng hàng ở đáy */
+.btn {
+    width: 100%;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #e2e8f0;
+}
+
+.btn-hot {
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+
+.btn-hot:hover {
+    background-color: #4338ca;
+}
+
+/* Responsive: màn hình hẹp (<= 768px) chuyển 1 cột và bỏ translateY của gói Pro */
+@media (max-width: 768px) {
+    .pricing-wrapper {
+        padding: 22px 16px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
+
+/* Hỗ trợ chế độ tối (Dark mode) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #0b1120;
+        color: #f1f5f9;
+    }
+
+    .pricing-wrapper {
+        background-color: #0f172a;
+        border-color: #1e293b;
+    }
+
+    .pricing-header p,
+    .plan-price .unit {
+        color: #94a3b8;
+    }
+
+    .plan {
+        background-color: #1e293b;
+        border-color: #334155;
+    }
+
+    .plan-price .amount {
+        color: #f8fafc;
+    }
+
+    .features li {
+        color: #cbd5e1;
+    }
+
+    .badge {
+        background-color: #334155;
+        color: #cbd5e1;
+    }
+
+    .badge-hot {
+        background-color: #312e81;
+        color: #c7d2fe;
+    }
+
+    .btn {
+        background-color: #334155;
+        color: #f8fafc;
+    }
+
+    .btn:hover {
+        background-color: #475569;
+    }
+
+    .btn-hot {
+        background-color: #4f46e5;
+    }
+}
