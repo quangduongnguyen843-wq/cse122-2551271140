@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <form class="the-dk" id="form-dang-ky" novalidate>
+            <h1>Đăng ký tài khoản</h1>
+            <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+            <!-- Trường 1: Họ và tên -->
+            <div class="nhom-truong">
+                <label for="ho-ten">Họ và tên</label>
+                <input type="text" id="ho-ten" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name">
+                <div class="tb" id="tb-ho-ten"></div>
+            </div>
+
+            <!-- Trường 2: Email -->
+            <div class="nhom-truong">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
+                <div class="tb" id="tb-email"></div>
+            </div>
+
+            <!-- Trường 3: Mật khẩu -->
+            <div class="nhom-truong">
+                <label for="mat-khau">Mật khẩu</label>
+                <input type="password" id="mat-khau" name="matKhau" placeholder="Ít nhất 6 ký tự" autocomplete="new-password">
+                <div class="tb" id="tb-mat-khau"></div>
+            </div>
+
+            <!-- Trường 4: Xác nhận mật khẩu -->
+            <div class="nhom-truong">
+                <label for="xac-nhan">Xác nhận mật khẩu</label>
+                <input type="password" id="xac-nhan" name="xacNhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
+                <div class="tb" id="tb-xac-nhan"></div>
+            </div>
+
+            <button type="submit" class="nut-dang-ky">Đăng ký</button>
+            <div class="ket-qua-gui" id="ket-qua-gui" aria-live="polite"></div>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
