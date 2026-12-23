@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f6f8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.khung-dong-ho-tong {
+    width: 620px;
+    max-width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    background-color: #ebedf0;
+}
+
+/* Khung đồng hồ nền đen (#000000) */
+.khung-den {
+    background-color: #000000;
+    padding: 28px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.led-so,
+.led-hai-cham {
+    height: 76px;
+    width: auto;
+    display: block;
+    user-select: none;
+}
+
+/* Hiệu ứng nhấp nháy mỗi giây cho dấu hai chấm */
+.nhap-nhay {
+    animation: hieu-ung-nhap-nhay 1s steps(1, end) infinite;
+}
+
+@keyframes hieu-ung-nhap-nhay {
+    0%, 49% {
+        opacity: 1;
+    }
+    50%, 100% {
+        opacity: 0.15;
+    }
+}
+
+/* Khung lời chào bên dưới */
+.khung-loi-chao {
+    background-color: #ebedf0;
+    padding: 24px 28px 28px;
+}
+
+.the-loi-chao {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 22px 16px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+#loi-chao {
+    color: #b71c1c;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 520px) {
+    .khung-den {
+        padding: 20px 12px;
+        gap: 4px;
+    }
+
+    .led-so,
+    .led-hai-cham {
+        height: 48px;
+    }
+
+    #loi-chao {
+        font-size: 28px;
+    }
+}
