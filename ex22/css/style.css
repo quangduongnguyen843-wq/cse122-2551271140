@@ -1,0 +1,147 @@
+/* Chế độ Sáng (mặc định) */
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+/* Chế độ Tối */
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--nen);
+    color: var(--chu);
+    min-height: 100vh;
+    padding: 32px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.khung-chinh {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+/* Thanh đầu trang */
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--vien);
+    transition: border-color 0.3s ease;
+}
+
+.thanh-dau h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Nút gạt hình viên thuốc (64px x 32px) */
+.cong-gat {
+    width: 64px;
+    height: 32px;
+    border-radius: 999px;
+    border: none;
+    background-color: #cbd5e1;
+    padding: 4px;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease;
+    flex-shrink: 0;
+}
+
+body.toi .cong-gat {
+    background-color: var(--nhan);
+}
+
+.nut-tron {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+body.toi .nut-tron {
+    transform: translateX(32px);
+}
+
+/* Các thẻ nội dung */
+.danh-sach-the {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.the {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    padding: 18px 20px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.the h2 {
+    color: var(--nhan);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    transition: color 0.3s ease;
+}
+
+.the p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.the code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13px;
+}
+
+/* Dòng trạng thái dưới cùng */
+.trang-thai {
+    margin-top: 18px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* Responsive cho màn hình điện thoại nhỏ */
+@media (max-width: 520px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 18px;
+    }
+
+    .the {
+        padding: 14px 16px;
+    }
+}
+
+/* Hỗ trợ nhận diện chế độ tối hệ thống khi chưa có lựa chọn thủ công */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: light dark;
+    }
+}
