@@ -93,3 +93,23 @@ body {
         font-size: 28px;
     }
 }
+
+/* Hỗ trợ chế độ tối (Dark mode) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+    }
+
+    .khung-dong-ho-tong,
+    .khung-loi-chao {
+        background-color: #1e1e1e;
+    }
+
+    .the-loi-chao {
+        background-color: #2a2a2a;
+    }
+
+    #loi-chao {
+        color: #ff6b6b;
+    }
+}
